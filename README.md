@@ -5,7 +5,7 @@
 
 ## Example
 
-To run the example project, clone the repo, open `Charts.xcworkspace` file.
+To run the example project, clone the repo, open `DGChartsDemo-iOS.xcodeproj` or `DGChartsDemo-macOS.xcodeproj` file.
 
 ## Requirements
 
