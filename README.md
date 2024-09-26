@@ -35,4 +35,4 @@ Sun, yangguang@webull.com
 
 ## License
 
-DGCharts is available under the MIT license. See the LICENSE file for more info.
+DGCharts is available under the Apache license. See the LICENSE file for more info.
