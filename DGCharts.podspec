@@ -8,7 +8,7 @@ Pod::Spec.new do |s|
   s.ios.deployment_target = "14.0"
   s.tvos.deployment_target = "14.0"
   s.osx.deployment_target = "11.0"
-  s.source = { :git => "https://gitlab.webullbroker.com:5253/yangguang/dgcharts.git", :tag => "v#{s.version}" }
+  s.source = { :git => "https://gitlab.webullbroker.com:5253/yangguang/dgcharts.git", :tag => s.version }
   s.default_subspec = "Core"
   s.swift_version = '5.10'
   s.cocoapods_version = '>= 1.5.0'
