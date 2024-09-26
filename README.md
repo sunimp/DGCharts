@@ -12,6 +12,7 @@ To run the example project, clone the repo, open `DGChartsDemo-iOS.xcodeproj` or
 * Xcode 15.4+
 * Swift 5.10+
 * iOS 14.0+
+* macOS 11.0+
 
 ## Installation
 
@@ -34,4 +35,4 @@ Sun, yangguang@webull.com
 
 ## License
 
-FSCalendar is available under the MIT license. See the LICENSE file for more info.
+DGCharts is available under the MIT license. See the LICENSE file for more info.
