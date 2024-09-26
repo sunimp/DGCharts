@@ -1,13 +1,13 @@
-// swift-tools-version:5.3
+// swift-tools-version:5.10
 // The swift-tools-version declares the minimum version of Swift required to build this package.
 import PackageDescription
 
 let package = Package(
     name: "DGCharts",
     platforms: [
-          .iOS(.v12),
-          .tvOS(.v12),
-          .macOS(.v10_12),
+          .iOS(.v14),
+          .tvOS(.v14),
+          .macOS(.v11),
     ],
     products: [
         .library(
@@ -21,7 +21,7 @@ let package = Package(
     targets: [
         .target(
             name: "DGCharts",
-            path: "Source/Charts",
+            path: "Sources/DGCharts",
             resources: [.copy("PrivacyInfo.xcprivacy")]
         )
     ],

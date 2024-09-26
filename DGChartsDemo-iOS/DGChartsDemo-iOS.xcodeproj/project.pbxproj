@@ -1,0 +1,662 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 60;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		068A9B191FBBF351003CF1AD /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 5B8EAF2F1AB32E15009697AA /* Images.xcassets */; };
+		068A9B1A1FBBF355003CF1AD /* Launch Screen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = B64D06EA1FB199130067418D /* Launch Screen.storyboard */; };
+		068A9B1B1FBBF366003CF1AD /* radar_marker@3x.png in Resources */ = {isa = PBXBuildFile; fileRef = 5B613DA31D526AD5000F1E98 /* radar_marker@3x.png */; };
+		A4EBEC052CA4F72D0099A785 /* DayAxisValueFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4EBEBFD2CA4F72D0099A785 /* DayAxisValueFormatter.swift */; };
+		A4EBEC072CA4F72D0099A785 /* CandleStickChartViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4EBEBE72CA4F72D0099A785 /* CandleStickChartViewController.swift */; };
+		A4EBEC082CA4F72D0099A785 /* HorizontalBarChartViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4EBEBEC2CA4F72D0099A785 /* HorizontalBarChartViewController.swift */; };
+		A4EBEC092CA4F72D0099A785 /* ColoredLineChartViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4EBEBE82CA4F72D0099A785 /* ColoredLineChartViewController.swift */; };
+		A4EBEC0A2CA4F72D0099A785 /* IntAxisValueFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4EBEBFE2CA4F72D0099A785 /* IntAxisValueFormatter.swift */; };
+		A4EBEC0B2CA4F72D0099A785 /* LineChartTimeViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4EBEBF02CA4F72D0099A785 /* LineChartTimeViewController.swift */; };
+		A4EBEC0C2CA4F72D0099A785 /* SinusBarChartViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4EBEBF92CA4F72D0099A785 /* SinusBarChartViewController.swift */; };
+		A4EBEC0D2CA4F72D0099A785 /* BarChartViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4EBEBE52CA4F72D0099A785 /* BarChartViewController.swift */; };
+		A4EBEC0E2CA4F72D0099A785 /* LineChart1ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4EBEBED2CA4F72D0099A785 /* LineChart1ViewController.swift */; };
+		A4EBEC0F2CA4F72D0099A785 /* LineChartFilledViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4EBEBEF2CA4F72D0099A785 /* LineChartFilledViewController.swift */; };
+		A4EBEC102CA4F72D0099A785 /* RadarChartViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4EBEBF72CA4F72D0099A785 /* RadarChartViewController.swift */; };
+		A4EBEC112CA4F72D0099A785 /* MultipleLinesChartViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4EBEBF22CA4F72D0099A785 /* MultipleLinesChartViewController.swift */; };
+		A4EBEC122CA4F72D0099A785 /* CombinedChartViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4EBEBE92CA4F72D0099A785 /* CombinedChartViewController.swift */; };
+		A4EBEC132CA4F72D0099A785 /* PositiveNegativeBarChartViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4EBEBF62CA4F72D0099A785 /* PositiveNegativeBarChartViewController.swift */; };
+		A4EBEC142CA4F72D0099A785 /* PiePolylineChartViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4EBEBF52CA4F72D0099A785 /* PiePolylineChartViewController.swift */; };
+		A4EBEC162CA4F72D0099A785 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4EBEC012CA4F72D0099A785 /* AppDelegate.swift */; };
+		A4EBEC172CA4F72D0099A785 /* MultipleBarChartViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4EBEBF12CA4F72D0099A785 /* MultipleBarChartViewController.swift */; };
+		A4EBEC182CA4F72D0099A785 /* PieChartViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4EBEBF42CA4F72D0099A785 /* PieChartViewController.swift */; };
+		A4EBEC192CA4F72D0099A785 /* AnotherBarChartViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4EBEBE42CA4F72D0099A785 /* AnotherBarChartViewController.swift */; };
+		A4EBEC1A2CA4F72D0099A785 /* BubbleChartViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4EBEBE62CA4F72D0099A785 /* BubbleChartViewController.swift */; };
+		A4EBEC1B2CA4F72D0099A785 /* StackedBarChartViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4EBEBFA2CA4F72D0099A785 /* StackedBarChartViewController.swift */; };
+		A4EBEC1C2CA4F72D0099A785 /* DemoListViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4EBEC032CA4F72D0099A785 /* DemoListViewController.swift */; };
+		A4EBEC1D2CA4F72D0099A785 /* LargeValueFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4EBEBFF2CA4F72D0099A785 /* LargeValueFormatter.swift */; };
+		A4EBEC1E2CA4F72D0099A785 /* DemoBaseViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4EBEC022CA4F72D0099A785 /* DemoBaseViewController.swift */; };
+		A4EBEC1F2CA4F72D0099A785 /* ScatterChartViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4EBEBF82CA4F72D0099A785 /* ScatterChartViewController.swift */; };
+		A4EBEC202CA4F72D0099A785 /* HalfPieChartViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4EBEBEB2CA4F72D0099A785 /* HalfPieChartViewController.swift */; };
+		A4EBEC212CA4F72D0099A785 /* LineChart2ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4EBEBEE2CA4F72D0099A785 /* LineChart2ViewController.swift */; };
+		A4EBEC222CA4F72D0099A785 /* DateValueFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4EBEBFC2CA4F72D0099A785 /* DateValueFormatter.swift */; };
+		A4EBEC232CA4F72D0099A785 /* NegativeStackedBarChartViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4EBEBF32CA4F72D0099A785 /* NegativeStackedBarChartViewController.swift */; };
+		A4EBEC242CA4F72D0099A785 /* CubicLineChartViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4EBEBEA2CA4F72D0099A785 /* CubicLineChartViewController.swift */; };
+		A4EBEC2B2CA4F8920099A785 /* XYMarkerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4EBEC2A2CA4F8920099A785 /* XYMarkerView.swift */; };
+		A4EBEC2C2CA4F8920099A785 /* BalloonMarker.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4EBEC282CA4F8920099A785 /* BalloonMarker.swift */; };
+		A4EBEC2D2CA4F8920099A785 /* RadarMarkerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4EBEC292CA4F8920099A785 /* RadarMarkerView.swift */; };
+		A4EBEC532CA4FF0D0099A785 /* LineChartTimeViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = A4EBEC432CA4FF0D0099A785 /* LineChartTimeViewController.xib */; };
+		A4EBEC542CA4FF0D0099A785 /* BarChartViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = A4EBEC382CA4FF0D0099A785 /* BarChartViewController.xib */; };
+		A4EBEC552CA4FF0D0099A785 /* RadarChartViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = A4EBEC4A2CA4FF0D0099A785 /* RadarChartViewController.xib */; };
+		A4EBEC562CA4FF0D0099A785 /* MultipleBarChartViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = A4EBEC442CA4FF0D0099A785 /* MultipleBarChartViewController.xib */; };
+		A4EBEC572CA4FF0D0099A785 /* LineChartFilledViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = A4EBEC422CA4FF0D0099A785 /* LineChartFilledViewController.xib */; };
+		A4EBEC582CA4FF0D0099A785 /* PiePolylineChartViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = A4EBEC482CA4FF0D0099A785 /* PiePolylineChartViewController.xib */; };
+		A4EBEC592CA4FF0D0099A785 /* StackedBarChartViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = A4EBEC4E2CA4FF0D0099A785 /* StackedBarChartViewController.xib */; };
+		A4EBEC5A2CA4FF0D0099A785 /* MultipleLinesChartViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = A4EBEC452CA4FF0D0099A785 /* MultipleLinesChartViewController.xib */; };
+		A4EBEC5B2CA4FF0D0099A785 /* CombinedChartViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = A4EBEC3C2CA4FF0D0099A785 /* CombinedChartViewController.xib */; };
+		A4EBEC5C2CA4FF0D0099A785 /* LineChart2ViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = A4EBEC412CA4FF0D0099A785 /* LineChart2ViewController.xib */; };
+		A4EBEC5D2CA4FF0D0099A785 /* NegativeStackedBarChartViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = A4EBEC462CA4FF0D0099A785 /* NegativeStackedBarChartViewController.xib */; };
+		A4EBEC5E2CA4FF0D0099A785 /* ColoredLineChartViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = A4EBEC3B2CA4FF0D0099A785 /* ColoredLineChartViewController.xib */; };
+		A4EBEC5F2CA4FF0D0099A785 /* HorizontalBarChartViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = A4EBEC3F2CA4FF0D0099A785 /* HorizontalBarChartViewController.xib */; };
+		A4EBEC602CA4FF0D0099A785 /* DemoListViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = A4EBEC502CA4FF0D0099A785 /* DemoListViewController.xib */; };
+		A4EBEC612CA4FF0D0099A785 /* AnotherBarChartViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = A4EBEC372CA4FF0D0099A785 /* AnotherBarChartViewController.xib */; };
+		A4EBEC622CA4FF0D0099A785 /* PositiveNegativeBarChartViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = A4EBEC492CA4FF0D0099A785 /* PositiveNegativeBarChartViewController.xib */; };
+		A4EBEC632CA4FF0D0099A785 /* RealmDemosViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = A4EBEC4B2CA4FF0D0099A785 /* RealmDemosViewController.xib */; };
+		A4EBEC642CA4FF0D0099A785 /* ScatterChartViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = A4EBEC4C2CA4FF0D0099A785 /* ScatterChartViewController.xib */; };
+		A4EBEC652CA4FF0D0099A785 /* SinusBarChartViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = A4EBEC4D2CA4FF0D0099A785 /* SinusBarChartViewController.xib */; };
+		A4EBEC662CA4FF0D0099A785 /* CubicLineChartViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = A4EBEC3D2CA4FF0D0099A785 /* CubicLineChartViewController.xib */; };
+		A4EBEC672CA4FF0D0099A785 /* LineChart1ViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = A4EBEC402CA4FF0D0099A785 /* LineChart1ViewController.xib */; };
+		A4EBEC682CA4FF0D0099A785 /* RadarMarkerView.xib in Resources */ = {isa = PBXBuildFile; fileRef = A4EBEC512CA4FF0D0099A785 /* RadarMarkerView.xib */; };
+		A4EBEC692CA4FF0D0099A785 /* BubbleChartViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = A4EBEC392CA4FF0D0099A785 /* BubbleChartViewController.xib */; };
+		A4EBEC6A2CA4FF0D0099A785 /* PieChartViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = A4EBEC472CA4FF0D0099A785 /* PieChartViewController.xib */; };
+		A4EBEC6B2CA4FF0D0099A785 /* HalfPieChartViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = A4EBEC3E2CA4FF0D0099A785 /* HalfPieChartViewController.xib */; };
+		A4EBEC6C2CA4FF0D0099A785 /* CandleStickChartViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = A4EBEC3A2CA4FF0D0099A785 /* CandleStickChartViewController.xib */; };
+		A4EBEC6F2CA4FF6B0099A785 /* DGCharts in Frameworks */ = {isa = PBXBuildFile; productRef = A4EBEC6E2CA4FF6B0099A785 /* DGCharts */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		225B36901F6EBBB10005B3D5 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		225B361D1F6EB9A50005B3D5 /* ChartsDemo-iOS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "ChartsDemo-iOS.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		5B613DA31D526AD5000F1E98 /* radar_marker@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "radar_marker@3x.png"; sourceTree = "<group>"; };
+		5B8EAF2F1AB32E15009697AA /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Images.xcassets; sourceTree = "<group>"; };
+		A4EBEBE42CA4F72D0099A785 /* AnotherBarChartViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnotherBarChartViewController.swift; sourceTree = "<group>"; };
+		A4EBEBE52CA4F72D0099A785 /* BarChartViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BarChartViewController.swift; sourceTree = "<group>"; };
+		A4EBEBE62CA4F72D0099A785 /* BubbleChartViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BubbleChartViewController.swift; sourceTree = "<group>"; };
+		A4EBEBE72CA4F72D0099A785 /* CandleStickChartViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CandleStickChartViewController.swift; sourceTree = "<group>"; };
+		A4EBEBE82CA4F72D0099A785 /* ColoredLineChartViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColoredLineChartViewController.swift; sourceTree = "<group>"; };
+		A4EBEBE92CA4F72D0099A785 /* CombinedChartViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CombinedChartViewController.swift; sourceTree = "<group>"; };
+		A4EBEBEA2CA4F72D0099A785 /* CubicLineChartViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CubicLineChartViewController.swift; sourceTree = "<group>"; };
+		A4EBEBEB2CA4F72D0099A785 /* HalfPieChartViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HalfPieChartViewController.swift; sourceTree = "<group>"; };
+		A4EBEBEC2CA4F72D0099A785 /* HorizontalBarChartViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HorizontalBarChartViewController.swift; sourceTree = "<group>"; };
+		A4EBEBED2CA4F72D0099A785 /* LineChart1ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LineChart1ViewController.swift; sourceTree = "<group>"; };
+		A4EBEBEE2CA4F72D0099A785 /* LineChart2ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LineChart2ViewController.swift; sourceTree = "<group>"; };
+		A4EBEBEF2CA4F72D0099A785 /* LineChartFilledViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LineChartFilledViewController.swift; sourceTree = "<group>"; };
+		A4EBEBF02CA4F72D0099A785 /* LineChartTimeViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LineChartTimeViewController.swift; sourceTree = "<group>"; };
+		A4EBEBF12CA4F72D0099A785 /* MultipleBarChartViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MultipleBarChartViewController.swift; sourceTree = "<group>"; };
+		A4EBEBF22CA4F72D0099A785 /* MultipleLinesChartViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MultipleLinesChartViewController.swift; sourceTree = "<group>"; };
+		A4EBEBF32CA4F72D0099A785 /* NegativeStackedBarChartViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NegativeStackedBarChartViewController.swift; sourceTree = "<group>"; };
+		A4EBEBF42CA4F72D0099A785 /* PieChartViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PieChartViewController.swift; sourceTree = "<group>"; };
+		A4EBEBF52CA4F72D0099A785 /* PiePolylineChartViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PiePolylineChartViewController.swift; sourceTree = "<group>"; };
+		A4EBEBF62CA4F72D0099A785 /* PositiveNegativeBarChartViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PositiveNegativeBarChartViewController.swift; sourceTree = "<group>"; };
+		A4EBEBF72CA4F72D0099A785 /* RadarChartViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RadarChartViewController.swift; sourceTree = "<group>"; };
+		A4EBEBF82CA4F72D0099A785 /* ScatterChartViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScatterChartViewController.swift; sourceTree = "<group>"; };
+		A4EBEBF92CA4F72D0099A785 /* SinusBarChartViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SinusBarChartViewController.swift; sourceTree = "<group>"; };
+		A4EBEBFA2CA4F72D0099A785 /* StackedBarChartViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StackedBarChartViewController.swift; sourceTree = "<group>"; };
+		A4EBEBFC2CA4F72D0099A785 /* DateValueFormatter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DateValueFormatter.swift; sourceTree = "<group>"; };
+		A4EBEBFD2CA4F72D0099A785 /* DayAxisValueFormatter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DayAxisValueFormatter.swift; sourceTree = "<group>"; };
+		A4EBEBFE2CA4F72D0099A785 /* IntAxisValueFormatter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IntAxisValueFormatter.swift; sourceTree = "<group>"; };
+		A4EBEBFF2CA4F72D0099A785 /* LargeValueFormatter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LargeValueFormatter.swift; sourceTree = "<group>"; };
+		A4EBEC012CA4F72D0099A785 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		A4EBEC022CA4F72D0099A785 /* DemoBaseViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoBaseViewController.swift; sourceTree = "<group>"; };
+		A4EBEC032CA4F72D0099A785 /* DemoListViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoListViewController.swift; sourceTree = "<group>"; };
+		A4EBEC282CA4F8920099A785 /* BalloonMarker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BalloonMarker.swift; sourceTree = "<group>"; };
+		A4EBEC292CA4F8920099A785 /* RadarMarkerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RadarMarkerView.swift; sourceTree = "<group>"; };
+		A4EBEC2A2CA4F8920099A785 /* XYMarkerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = XYMarkerView.swift; sourceTree = "<group>"; };
+		A4EBEC372CA4FF0D0099A785 /* AnotherBarChartViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = AnotherBarChartViewController.xib; sourceTree = "<group>"; };
+		A4EBEC382CA4FF0D0099A785 /* BarChartViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = BarChartViewController.xib; sourceTree = "<group>"; };
+		A4EBEC392CA4FF0D0099A785 /* BubbleChartViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = BubbleChartViewController.xib; sourceTree = "<group>"; };
+		A4EBEC3A2CA4FF0D0099A785 /* CandleStickChartViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = CandleStickChartViewController.xib; sourceTree = "<group>"; };
+		A4EBEC3B2CA4FF0D0099A785 /* ColoredLineChartViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = ColoredLineChartViewController.xib; sourceTree = "<group>"; };
+		A4EBEC3C2CA4FF0D0099A785 /* CombinedChartViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = CombinedChartViewController.xib; sourceTree = "<group>"; };
+		A4EBEC3D2CA4FF0D0099A785 /* CubicLineChartViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = CubicLineChartViewController.xib; sourceTree = "<group>"; };
+		A4EBEC3E2CA4FF0D0099A785 /* HalfPieChartViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = HalfPieChartViewController.xib; sourceTree = "<group>"; };
+		A4EBEC3F2CA4FF0D0099A785 /* HorizontalBarChartViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = HorizontalBarChartViewController.xib; sourceTree = "<group>"; };
+		A4EBEC402CA4FF0D0099A785 /* LineChart1ViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = LineChart1ViewController.xib; sourceTree = "<group>"; };
+		A4EBEC412CA4FF0D0099A785 /* LineChart2ViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = LineChart2ViewController.xib; sourceTree = "<group>"; };
+		A4EBEC422CA4FF0D0099A785 /* LineChartFilledViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = LineChartFilledViewController.xib; sourceTree = "<group>"; };
+		A4EBEC432CA4FF0D0099A785 /* LineChartTimeViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = LineChartTimeViewController.xib; sourceTree = "<group>"; };
+		A4EBEC442CA4FF0D0099A785 /* MultipleBarChartViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = MultipleBarChartViewController.xib; sourceTree = "<group>"; };
+		A4EBEC452CA4FF0D0099A785 /* MultipleLinesChartViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = MultipleLinesChartViewController.xib; sourceTree = "<group>"; };
+		A4EBEC462CA4FF0D0099A785 /* NegativeStackedBarChartViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = NegativeStackedBarChartViewController.xib; sourceTree = "<group>"; };
+		A4EBEC472CA4FF0D0099A785 /* PieChartViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = PieChartViewController.xib; sourceTree = "<group>"; };
+		A4EBEC482CA4FF0D0099A785 /* PiePolylineChartViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = PiePolylineChartViewController.xib; sourceTree = "<group>"; };
+		A4EBEC492CA4FF0D0099A785 /* PositiveNegativeBarChartViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = PositiveNegativeBarChartViewController.xib; sourceTree = "<group>"; };
+		A4EBEC4A2CA4FF0D0099A785 /* RadarChartViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = RadarChartViewController.xib; sourceTree = "<group>"; };
+		A4EBEC4B2CA4FF0D0099A785 /* RealmDemosViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = RealmDemosViewController.xib; sourceTree = "<group>"; };
+		A4EBEC4C2CA4FF0D0099A785 /* ScatterChartViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = ScatterChartViewController.xib; sourceTree = "<group>"; };
+		A4EBEC4D2CA4FF0D0099A785 /* SinusBarChartViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = SinusBarChartViewController.xib; sourceTree = "<group>"; };
+		A4EBEC4E2CA4FF0D0099A785 /* StackedBarChartViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = StackedBarChartViewController.xib; sourceTree = "<group>"; };
+		A4EBEC502CA4FF0D0099A785 /* DemoListViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = DemoListViewController.xib; sourceTree = "<group>"; };
+		A4EBEC512CA4FF0D0099A785 /* RadarMarkerView.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = RadarMarkerView.xib; sourceTree = "<group>"; };
+		B64D06EA1FB199130067418D /* Launch Screen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = "Launch Screen.storyboard"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		225B361A1F6EB9A50005B3D5 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A4EBEC6F2CA4FF6B0099A785 /* DGCharts in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		5B57BBA61A9B26AA0036A6CC = {
+			isa = PBXGroup;
+			children = (
+				A4EBEC042CA4F72D0099A785 /* DGChartsDemo */,
+				5B8EAF2E1AB32E15009697AA /* Resources */,
+				5B57BBB01A9B26AA0036A6CC /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		5B57BBB01A9B26AA0036A6CC /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				225B361D1F6EB9A50005B3D5 /* ChartsDemo-iOS.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		5B613DA21D526AD5000F1E98 /* markers */ = {
+			isa = PBXGroup;
+			children = (
+				5B613DA31D526AD5000F1E98 /* radar_marker@3x.png */,
+			);
+			path = markers;
+			sourceTree = "<group>";
+		};
+		5B8EAF2E1AB32E15009697AA /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				B64D06EA1FB199130067418D /* Launch Screen.storyboard */,
+				5B8EAF2F1AB32E15009697AA /* Images.xcassets */,
+				5B613DA21D526AD5000F1E98 /* markers */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		A4EBEBE32CA4F72D0099A785 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				A4EBEC282CA4F8920099A785 /* BalloonMarker.swift */,
+				A4EBEC292CA4F8920099A785 /* RadarMarkerView.swift */,
+				A4EBEC2A2CA4F8920099A785 /* XYMarkerView.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		A4EBEBFB2CA4F72D0099A785 /* Demos */ = {
+			isa = PBXGroup;
+			children = (
+				A4EBEBE42CA4F72D0099A785 /* AnotherBarChartViewController.swift */,
+				A4EBEBE52CA4F72D0099A785 /* BarChartViewController.swift */,
+				A4EBEBE62CA4F72D0099A785 /* BubbleChartViewController.swift */,
+				A4EBEBE72CA4F72D0099A785 /* CandleStickChartViewController.swift */,
+				A4EBEBE82CA4F72D0099A785 /* ColoredLineChartViewController.swift */,
+				A4EBEBE92CA4F72D0099A785 /* CombinedChartViewController.swift */,
+				A4EBEBEA2CA4F72D0099A785 /* CubicLineChartViewController.swift */,
+				A4EBEBEB2CA4F72D0099A785 /* HalfPieChartViewController.swift */,
+				A4EBEBEC2CA4F72D0099A785 /* HorizontalBarChartViewController.swift */,
+				A4EBEBED2CA4F72D0099A785 /* LineChart1ViewController.swift */,
+				A4EBEBEE2CA4F72D0099A785 /* LineChart2ViewController.swift */,
+				A4EBEBEF2CA4F72D0099A785 /* LineChartFilledViewController.swift */,
+				A4EBEBF02CA4F72D0099A785 /* LineChartTimeViewController.swift */,
+				A4EBEBF12CA4F72D0099A785 /* MultipleBarChartViewController.swift */,
+				A4EBEBF22CA4F72D0099A785 /* MultipleLinesChartViewController.swift */,
+				A4EBEBF32CA4F72D0099A785 /* NegativeStackedBarChartViewController.swift */,
+				A4EBEBF42CA4F72D0099A785 /* PieChartViewController.swift */,
+				A4EBEBF52CA4F72D0099A785 /* PiePolylineChartViewController.swift */,
+				A4EBEBF62CA4F72D0099A785 /* PositiveNegativeBarChartViewController.swift */,
+				A4EBEBF72CA4F72D0099A785 /* RadarChartViewController.swift */,
+				A4EBEBF82CA4F72D0099A785 /* ScatterChartViewController.swift */,
+				A4EBEBF92CA4F72D0099A785 /* SinusBarChartViewController.swift */,
+				A4EBEBFA2CA4F72D0099A785 /* StackedBarChartViewController.swift */,
+			);
+			path = Demos;
+			sourceTree = "<group>";
+		};
+		A4EBEC002CA4F72D0099A785 /* Formatters */ = {
+			isa = PBXGroup;
+			children = (
+				A4EBEBFC2CA4F72D0099A785 /* DateValueFormatter.swift */,
+				A4EBEBFD2CA4F72D0099A785 /* DayAxisValueFormatter.swift */,
+				A4EBEBFE2CA4F72D0099A785 /* IntAxisValueFormatter.swift */,
+				A4EBEBFF2CA4F72D0099A785 /* LargeValueFormatter.swift */,
+			);
+			path = Formatters;
+			sourceTree = "<group>";
+		};
+		A4EBEC042CA4F72D0099A785 /* DGChartsDemo */ = {
+			isa = PBXGroup;
+			children = (
+				A4EBEBE32CA4F72D0099A785 /* Components */,
+				A4EBEBFB2CA4F72D0099A785 /* Demos */,
+				A4EBEC002CA4F72D0099A785 /* Formatters */,
+				A4EBEC012CA4F72D0099A785 /* AppDelegate.swift */,
+				A4EBEC022CA4F72D0099A785 /* DemoBaseViewController.swift */,
+				A4EBEC032CA4F72D0099A785 /* DemoListViewController.swift */,
+				A4EBEC522CA4FF0D0099A785 /* XIBs */,
+			);
+			path = DGChartsDemo;
+			sourceTree = "<group>";
+		};
+		A4EBEC4F2CA4FF0D0099A785 /* Demos */ = {
+			isa = PBXGroup;
+			children = (
+				A4EBEC372CA4FF0D0099A785 /* AnotherBarChartViewController.xib */,
+				A4EBEC382CA4FF0D0099A785 /* BarChartViewController.xib */,
+				A4EBEC392CA4FF0D0099A785 /* BubbleChartViewController.xib */,
+				A4EBEC3A2CA4FF0D0099A785 /* CandleStickChartViewController.xib */,
+				A4EBEC3B2CA4FF0D0099A785 /* ColoredLineChartViewController.xib */,
+				A4EBEC3C2CA4FF0D0099A785 /* CombinedChartViewController.xib */,
+				A4EBEC3D2CA4FF0D0099A785 /* CubicLineChartViewController.xib */,
+				A4EBEC3E2CA4FF0D0099A785 /* HalfPieChartViewController.xib */,
+				A4EBEC3F2CA4FF0D0099A785 /* HorizontalBarChartViewController.xib */,
+				A4EBEC402CA4FF0D0099A785 /* LineChart1ViewController.xib */,
+				A4EBEC412CA4FF0D0099A785 /* LineChart2ViewController.xib */,
+				A4EBEC422CA4FF0D0099A785 /* LineChartFilledViewController.xib */,
+				A4EBEC432CA4FF0D0099A785 /* LineChartTimeViewController.xib */,
+				A4EBEC442CA4FF0D0099A785 /* MultipleBarChartViewController.xib */,
+				A4EBEC452CA4FF0D0099A785 /* MultipleLinesChartViewController.xib */,
+				A4EBEC462CA4FF0D0099A785 /* NegativeStackedBarChartViewController.xib */,
+				A4EBEC472CA4FF0D0099A785 /* PieChartViewController.xib */,
+				A4EBEC482CA4FF0D0099A785 /* PiePolylineChartViewController.xib */,
+				A4EBEC492CA4FF0D0099A785 /* PositiveNegativeBarChartViewController.xib */,
+				A4EBEC4A2CA4FF0D0099A785 /* RadarChartViewController.xib */,
+				A4EBEC4B2CA4FF0D0099A785 /* RealmDemosViewController.xib */,
+				A4EBEC4C2CA4FF0D0099A785 /* ScatterChartViewController.xib */,
+				A4EBEC4D2CA4FF0D0099A785 /* SinusBarChartViewController.xib */,
+				A4EBEC4E2CA4FF0D0099A785 /* StackedBarChartViewController.xib */,
+			);
+			path = Demos;
+			sourceTree = "<group>";
+		};
+		A4EBEC522CA4FF0D0099A785 /* XIBs */ = {
+			isa = PBXGroup;
+			children = (
+				A4EBEC4F2CA4FF0D0099A785 /* Demos */,
+				A4EBEC502CA4FF0D0099A785 /* DemoListViewController.xib */,
+				A4EBEC512CA4FF0D0099A785 /* RadarMarkerView.xib */,
+			);
+			path = XIBs;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		225B361C1F6EB9A50005B3D5 /* ChartsDemo-iOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 225B362C1F6EB9A50005B3D5 /* Build configuration list for PBXNativeTarget "ChartsDemo-iOS" */;
+			buildPhases = (
+				225B36191F6EB9A50005B3D5 /* Sources */,
+				225B361A1F6EB9A50005B3D5 /* Frameworks */,
+				225B361B1F6EB9A50005B3D5 /* Resources */,
+				225B36901F6EBBB10005B3D5 /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "ChartsDemo-iOS";
+			productName = "ChartsDemo-Swift";
+			productReference = 225B361D1F6EB9A50005B3D5 /* ChartsDemo-iOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		5B57BBA71A9B26AA0036A6CC /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastSwiftMigration = 0700;
+				LastSwiftUpdateCheck = 0700;
+				LastUpgradeCheck = 1600;
+				ORGANIZATIONNAME = dcg;
+				TargetAttributes = {
+					225B361C1F6EB9A50005B3D5 = {
+						CreatedOnToolsVersion = 9.0;
+						LastSwiftMigration = 1150;
+					};
+				};
+			};
+			buildConfigurationList = 5B57BBAA1A9B26AA0036A6CC /* Build configuration list for PBXProject "DGChartsDemo-iOS" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 5B57BBA61A9B26AA0036A6CC;
+			packageReferences = (
+				A4EBEC6D2CA4FF6B0099A785 /* XCLocalSwiftPackageReference "../../DGCharts" */,
+			);
+			productRefGroup = 5B57BBB01A9B26AA0036A6CC /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				225B361C1F6EB9A50005B3D5 /* ChartsDemo-iOS */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		225B361B1F6EB9A50005B3D5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				068A9B1A1FBBF355003CF1AD /* Launch Screen.storyboard in Resources */,
+				A4EBEC532CA4FF0D0099A785 /* LineChartTimeViewController.xib in Resources */,
+				A4EBEC542CA4FF0D0099A785 /* BarChartViewController.xib in Resources */,
+				A4EBEC552CA4FF0D0099A785 /* RadarChartViewController.xib in Resources */,
+				A4EBEC562CA4FF0D0099A785 /* MultipleBarChartViewController.xib in Resources */,
+				A4EBEC572CA4FF0D0099A785 /* LineChartFilledViewController.xib in Resources */,
+				A4EBEC582CA4FF0D0099A785 /* PiePolylineChartViewController.xib in Resources */,
+				A4EBEC592CA4FF0D0099A785 /* StackedBarChartViewController.xib in Resources */,
+				A4EBEC5A2CA4FF0D0099A785 /* MultipleLinesChartViewController.xib in Resources */,
+				A4EBEC5B2CA4FF0D0099A785 /* CombinedChartViewController.xib in Resources */,
+				A4EBEC5C2CA4FF0D0099A785 /* LineChart2ViewController.xib in Resources */,
+				A4EBEC5D2CA4FF0D0099A785 /* NegativeStackedBarChartViewController.xib in Resources */,
+				A4EBEC5E2CA4FF0D0099A785 /* ColoredLineChartViewController.xib in Resources */,
+				A4EBEC5F2CA4FF0D0099A785 /* HorizontalBarChartViewController.xib in Resources */,
+				A4EBEC602CA4FF0D0099A785 /* DemoListViewController.xib in Resources */,
+				A4EBEC612CA4FF0D0099A785 /* AnotherBarChartViewController.xib in Resources */,
+				A4EBEC622CA4FF0D0099A785 /* PositiveNegativeBarChartViewController.xib in Resources */,
+				A4EBEC632CA4FF0D0099A785 /* RealmDemosViewController.xib in Resources */,
+				A4EBEC642CA4FF0D0099A785 /* ScatterChartViewController.xib in Resources */,
+				A4EBEC652CA4FF0D0099A785 /* SinusBarChartViewController.xib in Resources */,
+				A4EBEC662CA4FF0D0099A785 /* CubicLineChartViewController.xib in Resources */,
+				A4EBEC672CA4FF0D0099A785 /* LineChart1ViewController.xib in Resources */,
+				A4EBEC682CA4FF0D0099A785 /* RadarMarkerView.xib in Resources */,
+				A4EBEC692CA4FF0D0099A785 /* BubbleChartViewController.xib in Resources */,
+				A4EBEC6A2CA4FF0D0099A785 /* PieChartViewController.xib in Resources */,
+				A4EBEC6B2CA4FF0D0099A785 /* HalfPieChartViewController.xib in Resources */,
+				A4EBEC6C2CA4FF0D0099A785 /* CandleStickChartViewController.xib in Resources */,
+				068A9B191FBBF351003CF1AD /* Images.xcassets in Resources */,
+				068A9B1B1FBBF366003CF1AD /* radar_marker@3x.png in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		225B36191F6EB9A50005B3D5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A4EBEC052CA4F72D0099A785 /* DayAxisValueFormatter.swift in Sources */,
+				A4EBEC072CA4F72D0099A785 /* CandleStickChartViewController.swift in Sources */,
+				A4EBEC082CA4F72D0099A785 /* HorizontalBarChartViewController.swift in Sources */,
+				A4EBEC092CA4F72D0099A785 /* ColoredLineChartViewController.swift in Sources */,
+				A4EBEC0A2CA4F72D0099A785 /* IntAxisValueFormatter.swift in Sources */,
+				A4EBEC0B2CA4F72D0099A785 /* LineChartTimeViewController.swift in Sources */,
+				A4EBEC0C2CA4F72D0099A785 /* SinusBarChartViewController.swift in Sources */,
+				A4EBEC0D2CA4F72D0099A785 /* BarChartViewController.swift in Sources */,
+				A4EBEC0E2CA4F72D0099A785 /* LineChart1ViewController.swift in Sources */,
+				A4EBEC0F2CA4F72D0099A785 /* LineChartFilledViewController.swift in Sources */,
+				A4EBEC102CA4F72D0099A785 /* RadarChartViewController.swift in Sources */,
+				A4EBEC112CA4F72D0099A785 /* MultipleLinesChartViewController.swift in Sources */,
+				A4EBEC122CA4F72D0099A785 /* CombinedChartViewController.swift in Sources */,
+				A4EBEC2B2CA4F8920099A785 /* XYMarkerView.swift in Sources */,
+				A4EBEC2C2CA4F8920099A785 /* BalloonMarker.swift in Sources */,
+				A4EBEC2D2CA4F8920099A785 /* RadarMarkerView.swift in Sources */,
+				A4EBEC132CA4F72D0099A785 /* PositiveNegativeBarChartViewController.swift in Sources */,
+				A4EBEC142CA4F72D0099A785 /* PiePolylineChartViewController.swift in Sources */,
+				A4EBEC162CA4F72D0099A785 /* AppDelegate.swift in Sources */,
+				A4EBEC172CA4F72D0099A785 /* MultipleBarChartViewController.swift in Sources */,
+				A4EBEC182CA4F72D0099A785 /* PieChartViewController.swift in Sources */,
+				A4EBEC192CA4F72D0099A785 /* AnotherBarChartViewController.swift in Sources */,
+				A4EBEC1A2CA4F72D0099A785 /* BubbleChartViewController.swift in Sources */,
+				A4EBEC1B2CA4F72D0099A785 /* StackedBarChartViewController.swift in Sources */,
+				A4EBEC1C2CA4F72D0099A785 /* DemoListViewController.swift in Sources */,
+				A4EBEC1D2CA4F72D0099A785 /* LargeValueFormatter.swift in Sources */,
+				A4EBEC1E2CA4F72D0099A785 /* DemoBaseViewController.swift in Sources */,
+				A4EBEC1F2CA4F72D0099A785 /* ScatterChartViewController.swift in Sources */,
+				A4EBEC202CA4F72D0099A785 /* HalfPieChartViewController.swift in Sources */,
+				A4EBEC212CA4F72D0099A785 /* LineChart2ViewController.swift in Sources */,
+				A4EBEC222CA4F72D0099A785 /* DateValueFormatter.swift in Sources */,
+				A4EBEC232CA4F72D0099A785 /* NegativeStackedBarChartViewController.swift in Sources */,
+				A4EBEC242CA4F72D0099A785 /* CubicLineChartViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		225B362D1F6EB9A50005B3D5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				INFOPLIST_FILE = "$(SRCROOT)/DGChartsDemo/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.dcg.ChartsDemo-Swift";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		225B362E1F6EB9A50005B3D5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				INFOPLIST_FILE = "$(SRCROOT)/DGChartsDemo/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.dcg.ChartsDemo-Swift";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		5B57BBD01A9B26AA0036A6CC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				MTL_ENABLE_DEBUG_INFO = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		5B57BBD11A9B26AA0036A6CC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		225B362C1F6EB9A50005B3D5 /* Build configuration list for PBXNativeTarget "ChartsDemo-iOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				225B362D1F6EB9A50005B3D5 /* Debug */,
+				225B362E1F6EB9A50005B3D5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5B57BBAA1A9B26AA0036A6CC /* Build configuration list for PBXProject "DGChartsDemo-iOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5B57BBD01A9B26AA0036A6CC /* Debug */,
+				5B57BBD11A9B26AA0036A6CC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		A4EBEC6D2CA4FF6B0099A785 /* XCLocalSwiftPackageReference "../../DGCharts" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../../DGCharts;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		A4EBEC6E2CA4FF6B0099A785 /* DGCharts */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = DGCharts;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 5B57BBA71A9B26AA0036A6CC /* Project object */;
+}
