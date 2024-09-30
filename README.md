@@ -19,7 +19,7 @@ To run the example project, clone the repo, open `DGChartsDemo-iOS.xcodeproj` or
 
 ### SPM:
 
-Add dependency using HTTP:
+Add dependency using HTTPS:
 ```swift
 dependencies: [
     .package(url: "https://gitlab.webullbroker.com:5253/yangguang/DGCharts.git", branch: "spm")
