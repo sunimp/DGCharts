@@ -1,6 +1,7 @@
 [修改版的 DGCharts](https://github.com/ChartsOrg/Charts/)
 
-当前同步版本: 5.1.0
+上游版本: 5.1.0
+
 # DGCharts
 
 ## Example
@@ -16,17 +17,19 @@ To run the example project, clone the repo, open `DGChartsDemo-iOS.xcodeproj` or
 
 ## Installation
 
-### SPM (Recommended):
+### SPM:
 
-Add dependency:
+Add dependency using HTTP:
 ```swift
-.package(url: "https://gitlab.webullbroker.com:5253/yangguang/dgcharts.git", from: "6.0.0")
+dependencies: [
+    .package(url: "https://gitlab.webullbroker.com:5253/yangguang/DGCharts.git", branch: "spm")
+]
 ```
-
-### CocoaPods:
-
-```ruby
-pod 'DGCharts', '>= 6.0.0'
+or SSH:
+```swift
+dependencies: [
+    .package(url: "ssh://git@gitlab.webullbroker.com:5153/yangguang/DGCharts.git", branch: "spm")
+]
 ```
 
 ## Author
